@@ -1,0 +1,586 @@
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    color: white;
+    position: relative;
+    background-color: black;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+button {
+    background-color: white;
+    border-radius: 15px;
+    width: 143px;
+    height: 42px;
+}
+
+
+
+
+
+.header-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 15px;
+}
+
+.header-container img {
+    height: 40px;
+}
+
+.header-nav {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.header-nav a {
+    text-decoration: none;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+.btn-primary {
+    padding: 10px 20px;
+    background-color: white;
+    color: black;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-family: Arial, sans-serif;
+}
+
+
+
+
+
+.wal {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    text-align: center;
+    height: 600px;
+    max-height: 600px;
+    padding-bottom: 50px;
+    background: 
+        linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 15)),
+        url('figma/oboi.jpg') center/cover no-repeat;
+}
+
+.textunderheader h2 {
+    font-size: 24px;
+    margin-bottom: 5px;
+}
+
+.textunderheader h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.textunderheader p {
+    font-size: 18px;
+    max-width: 600px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+.logosection {
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+    gap: 30px;
+    padding-right: 10px;
+}
+
+.lgo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.lgo img {
+    height: 16px;
+}
+
+.lgo h6 {
+    margin: 0;
+    font-size: 10px;
+    font-weight: normal;
+}
+
+
+
+
+
+.wwdh1 {
+    text-align: center;
+}
+
+.wwdh4 {
+    text-align: center;
+}
+
+.wwd {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-end;
+    border-radius: 5%;
+}
+
+.wwd1,
+.wwd2,
+.wwd3,
+.wwd4 {
+    width: 576px;
+    height: 600px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-color: black;
+}
+
+.wwd1 { background-image: url(figma/wwd/wwd1.jpg); }
+.wwd2 { background-image: url(figma/wwd/wwd2.jpg); }
+.wwd3 { background-image: url(figma/wwd/wwd3.jpg); }
+.wwd4 { background-image: url(figma/wwd/wwd4.jpg); }
+
+.wwdSection {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 130px;
+    justify-content: center;
+    min-height: 1500px;
+}
+
+
+
+
+
+.fuji {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-end;
+    padding: 20px;
+    height: 600px;
+    max-width: 1600px;
+    position: relative;
+    background: 
+        linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)),
+        url(figma/fuji.jpg) center/cover no-repeat;
+}
+
+.logosection2 {
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+    gap: 30px;
+    padding-right: 10px;
+    position: absolute;
+    bottom: 20px;
+}
+
+.fuj{
+    padding-right: 20px;
+}
+
+.fuj p{
+    width: 250px;
+}
+
+
+
+
+
+.tttwu{
+    position: relative;
+    height: 540px;
+    max-width: 1600px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.tttwu .img{
+    max-width: 720px;
+    max-height: 540px;
+    position: absolute;
+    right: 0px;
+    top: 0;
+    gap: 5px;
+}
+
+.logosection3 {
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+    gap: 30px;
+    padding-right: 10px;
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+}
+
+.tttwu p{
+    max-width: 400px;
+    padding-left: 20px;
+}
+.tttwu h1{
+    max-width: 400px;
+    padding-left: 20px;
+}
+.tttwu h3{
+    max-width: 400px;
+    padding-left: 20px;
+}
+
+.tttwu button{
+    max-width: 400px;
+    margin-left: 20px;
+}
+
+
+
+
+
+.monstorl{
+    min-width: 900px;
+    max-width: 1600px;
+    height: 700px;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    justify-content: center;
+    align-items: flex-end;
+    background:
+        url('figma/msleafs.jpg') center/cover no-repeat;
+}
+
+.logosection4 {
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+    gap: 30px;
+    padding-right: 20px;
+    position: absolute;
+    bottom: 20px;
+}
+
+.mons{
+    padding-right: 20px;
+}
+
+.mons p{
+    width: 250px;
+}
+
+
+
+
+
+.pastc{
+    min-width: 300px;
+    max-width: 1600px;
+    height: 500px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+
+
+.himalays{
+    min-width: 300px;
+    max-width: 1600px;
+    height: 600px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-end;
+    background:
+        url('figma/himalai.jpg') center/cover no-repeat;
+}
+
+.logosection5 {
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+    gap: 30px;
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+}
+
+.him p{
+    width: 250px;
+    padding-right: 20px;
+}
+
+
+
+
+
+.nhw{
+    min-width: 300px;
+    max-width: 1600px;
+    height: 414px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+
+
+/* =======================================
+   СТИЛИ ДЛЯ FOOTER
+   ======================================= */
+
+.site-footer {
+    background-color: #000;
+    color: #fff;
+    padding: 80px 0; /* Убираем боковые отступы здесь, центрируем контент ниже */
+    font-family: Arial, sans-serif; /* Используем ваш основной шрифт */
+}
+
+/* Контейнер для центрирования контента футера */
+.footer-content-wrapper {
+    max-width: 1200px; /* Совпадает с header-container */
+    margin: 0 auto;
+    padding: 0 10px; /* Небольшой отступ, если экран уже 1200px */
+}
+
+/* Стили для первой секции (логотип и ссылки) */
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start; /* Выравнивание по верхнему краю */
+    margin-bottom: 50px;
+}
+
+.footer-logo-section {
+    /* Ширина должна быть достаточной для логотипа и теглайна, но не фиксированной */
+    width: 35%; 
+}
+
+.footer-logo-img {
+    height: 20px;
+    width: auto;
+    margin: 0 0 10px 0;
+    display: block;
+}
+
+.footer-tagline {
+    font-size: 14px;
+    color: #a0a0a0;
+    margin: 0;
+    line-height: 1.5;
+    max-width: 250px; /* Ограничиваем ширину теглайна */
+}
+
+.footer-links-container {
+    display: flex;
+    /* Увеличиваем расстояние между колонками, чтобы они были справа */
+    gap: 100px; 
+}
+
+.column-title {
+    font-size: 12px;
+    font-weight: bold;
+    color: #a0a0a0;
+    margin-top: 0;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.link-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.link-list li {
+    margin-bottom: 10px;
+}
+
+.link-list a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s;
+}
+
+.link-list a:hover {
+    color: #e0e0e0;
+}
+
+/* Разделитель */
+.footer-divider {
+    border: none;
+    height: 1px;
+    background-color: #222;
+    margin: 30px 0;
+    max-width: 1200px;
+    margin: 30px auto; /* Центрируем разделитель */
+}
+
+/* Секция подписки */
+.footer-newsletter {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 0 10px;
+}
+
+.newsletter-text {
+    width: 60%; /* Даем больше места тексту */
+}
+
+.newsletter-tagline {
+    font-size: 14px;
+    color: #a0a0a0;
+    margin: 0;
+}
+
+.newsletter-form {
+    display: flex;
+    width: 300px;
+    height: 42px; /* Устанавливаем высоту в соответствии с кнопками из вашего кода */
+}
+
+.newsletter-input {
+    flex-grow: 1;
+    background-color: #fff;
+    border: none;
+    padding: 0 20px;
+    border-radius: 0;
+    font-size: 14px;
+    height: 100%; /* Занимаем всю высоту формы */
+}
+
+.newsletter-button {
+    width: 42px; /* Делаем квадратной, как на оригинале */
+    min-width: 42px;
+    background-color: #000;
+    border: none;
+    cursor: pointer;
+    margin-left: -1px;
+    position: relative;
+    height: 100%;
+}
+
+.newsletter-button::after {
+    content: '→'; 
+    color: #fff;
+    font-size: 20px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+/* Нижняя секция (копирайт и соцсети) */
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 10px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 10px 10px 0;
+}
+
+.footer-copyright {
+    font-size: 14px;
+    color: #a0a0a0;
+    margin: 0;
+}
+
+.social-links a {
+    color: #fff;
+    font-size: 18px;
+    margin-left: 20px;
+    opacity: 0.8; /* Приближаем к оригиналу, где иконки не чисто белые */
+    text-decoration: none;
+    transition: opacity 0.3s;
+}
+
+.social-links a:hover {
+    opacity: 1;
+}
+
+/* =======================================
+   АДАПТИВНОСТЬ FOOTER
+   ======================================= */
+
+@media (max-width: 900px) {
+    .site-footer {
+        padding: 60px 0;
+    }
+    
+    .footer-content,
+    .footer-newsletter,
+    .footer-bottom {
+        flex-direction: column;
+        gap: 30px;
+        max-width: 600px; /* Ограничиваем ширину для узких экранов */
+        padding: 0 20px;
+        margin: 30px auto;
+    }
+
+    .footer-content {
+        align-items: flex-start;
+    }
+    
+    .footer-logo-section {
+        width: 100%;
+    }
+    
+    .footer-links-container {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        width: 100%;
+        gap: 20px;
+    }
+
+    .newsletter-text {
+        width: 100%;
+    }
+    
+    .newsletter-form {
+        width: 100%;
+    }
+
+    .footer-bottom {
+        align-items: flex-start;
+        padding-bottom: 20px;
+    }
+
+    .social-links {
+        margin-top: 10px;
+    }
+
+    .social-links a:first-child {
+        margin-left: 0;
+    }
+}
